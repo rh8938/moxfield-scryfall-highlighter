@@ -37,3 +37,5 @@ A lightweight Chrome extension that lets you run any [Scryfall](https://scryfall
 2. Click the Scryfall Highlight button in the bottom-right corner of the page.
 3. Enter any Scryfall search query (e.g., o-tag:removal or t:instant cmc<=2) and press Enter.
 4. Matching cards in your deck will be highlighted with an amber border, and the toolbar will display the total match count. Click Clear to remove the highlights.
+
+<img width="3116" height="1851" alt="image" src="https://github.com/user-attachments/assets/660a43ac-ca3c-44bf-bed0-2a24daab3f70" />
