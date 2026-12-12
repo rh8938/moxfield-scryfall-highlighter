@@ -39,3 +39,5 @@ A lightweight Chrome extension that lets you run any [Scryfall](https://scryfall
 4. Matching cards in your deck will be highlighted with an amber border, and the toolbar will display the total match count. Click Clear to remove the highlights.
 
 <img width="3116" height="1851" alt="image" src="https://github.com/user-attachments/assets/660a43ac-ca3c-44bf-bed0-2a24daab3f70" />
+
+Code partially generated and reviewed with Gemini
